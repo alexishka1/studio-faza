@@ -1396,3 +1396,247 @@ img {
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+/* ==========================================================
+   JAWATRA-INSPIRED ENTRANCE / LANDING PAGE STYLES
+   Minimalist, editorial, high-fashion studio aesthetic
+   ========================================================== */
+
+.jawatra-landing-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  overflow-x: hidden;
+}
+
+.jawatra-landing-container {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 5rem 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .jawatra-landing-container {
+    padding: 1.8rem 1.2rem 3.5rem 1.2rem;
+  }
+}
+
+/* Centered Top Headline */
+.jawatra-hero-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.65rem, 3.4vw, 2.5rem);
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.35;
+  color: var(--color-text);
+  max-width: 840px;
+  margin: 1.5rem auto 2.2rem auto;
+  letter-spacing: -0.01em;
+}
+
+/* Centered Statement Quote */
+.jawatra-statement {
+  font-family: var(--font-sans);
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  text-align: center;
+  line-height: 1.75;
+  color: var(--color-text);
+  max-width: 860px;
+  margin: 4.5rem auto 4.5rem auto;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+@media (max-width: 768px) {
+  .jawatra-statement {
+    margin: 3rem auto 3rem auto;
+    font-size: 1.05rem;
+  }
+}
+
+/* 2-Column Blocks for Services and Studio */
+.jawatra-columns-block {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3.5rem;
+  align-items: center;
+  margin: 4rem 0;
+}
+
+.jawatra-columns-block.jawatra-studio-grid {
+  grid-template-columns: 1.1fr 0.9fr;
+}
+
+@media (max-width: 860px) {
+  .jawatra-columns-block,
+  .jawatra-columns-block.jawatra-studio-grid {
+    grid-template-columns: 1fr;
+    gap: 2.2rem;
+    margin: 3rem 0;
+  }
+}
+
+.jawatra-column-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.jawatra-section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 1rem;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+
+.jawatra-section-desc {
+  font-family: var(--font-sans);
+  font-size: clamp(0.92rem, 1.2vw, 1rem);
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  margin-bottom: 2rem;
+  text-align: justify;
+}
+
+/* Studio by Jawatra Signature Pill Buttons */
+.jawatra-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100px;
+  background-color: var(--color-text);
+  color: var(--color-bg);
+  padding: 11px 36px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.jawatra-pill-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
+  opacity: 0.92;
+}
+
+/* Minimalist Divider Line */
+.jawatra-divider {
+  border: none;
+  border-top: 1px solid var(--color-border);
+  margin: 4.5rem 0;
+  opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+  .jawatra-divider {
+    margin: 3rem 0;
+  }
+}
+
+/* Studio by Jawatra Authentic Footer Bar */
+.jawatra-footer-bar {
+  background-color: #2b2729;
+  color: #ffffff;
+  padding: 3.8rem 1.5rem 2.8rem 1.5rem;
+  text-align: center;
+  width: 100%;
+  margin-top: auto;
+}
+
+.jawatra-footer-content {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.jawatra-footer-address {
+  color: #ffffff;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  max-width: 680px;
+  margin: 0;
+  letter-spacing: 0.01em;
+}
+
+.jawatra-footer-contact {
+  color: #ffffff;
+  font-size: 0.95rem;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  letter-spacing: 0.02em;
+}
+
+.jawatra-footer-contact a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+  font-weight: 500;
+}
+
+.jawatra-footer-contact a:hover {
+  opacity: 0.75;
+  text-decoration: underline;
+}
+
+.jawatra-footer-dot {
+  opacity: 0.6;
+  font-size: 0.8rem;
+}
+
+.jawatra-footer-socials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-top: 0.6rem;
+}
+
+.jawatra-social-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.jawatra-social-circle:hover {
+  background-color: #ffffff;
+  color: #2b2729;
+  transform: translateY(-2px) scale(1.08);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+.jawatra-footer-copyright {
+  margin-top: 1.8rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  width: 100%;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.65);
+  letter-spacing: 0.03em;
+}
+
+
